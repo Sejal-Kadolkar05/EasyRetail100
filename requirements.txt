@@ -1,1 +1,1 @@
-# No external dependencies required
+# No external dependencies requiredgit commit -m "Updated EasyRetail project"git commit -m "Updated EasyRetail project"
